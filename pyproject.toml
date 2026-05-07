@@ -37,7 +37,7 @@ dev = [
     "pytest-cov>=5.0",
     # 0.13.325 pins homeassistant==2026.4.4 — keep test harness aligned with
     # the runtime floor above so transitive resolution stays consistent.
-    "pytest-homeassistant-custom-component>=0.13.325,<0.13.326",
+    "pytest-homeassistant-custom-component>=0.13.329,<0.13.330",
     "ruff>=0.7",
     "mypy>=1.13",
     "pre-commit>=4.0",
